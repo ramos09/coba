@@ -21,6 +21,8 @@ function BugList() {
         <tbody>
           {bugs.map(bug => (
             <tr key={bug._id}>
+              <tr key={bug._doi}></tr>
+              <tr key={bug._makan}></tr>
               <td>{bug.title}</td>
               <td>{bug.status}</td>
               <td>{bug.priority}</td>
